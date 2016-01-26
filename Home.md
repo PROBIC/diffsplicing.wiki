@@ -64,7 +64,7 @@ Output: scaling_factors
 
 Outputs: t1_r1.rpkm_gene_scaled, t1_r1.rpkm_reltr_scaled, t1_r1.rpkm_abstr_scaled
 
-# Compute BitSeq mean and variances:
+# Compute BitSeq means and variances:
 
 `mcmc_filenames_in=list("t1_r1.rpkm_gene_scaled") # apply the same also for *_reltr_scaled and *_abstr_scaled`
 
@@ -75,6 +75,8 @@ Outputs: t1_r1.rpkm_gene_scaled, t1_r1.rpkm_reltr_scaled, t1_r1.rpkm_abstr_scale
 `getMeanTecVar(mcmc_filenames_in,noLines,noSkip)`
 
 Outputs: t1_r1.rpkm_gene_scaled_MeanTecVar, t1_r1.rpkm_reltr_scaled_MeanTecVar, t1_r1.rpkm_abstr_scaled_MeanTecVar.
+
+# 
 
 
 
