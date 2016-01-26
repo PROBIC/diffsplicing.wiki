@@ -18,7 +18,7 @@ Here you can find a brief manual for using our R and Matlab codes in order to re
 
 Above process produces the *.rpkm file which contains 500 MCMC samples of the expression level estimates for each transcript included in the reference transcriptome file.
 
-# Computing overall gene levels:
+# Computing overall gene expression levels:
 
 `indexFile="tr_indices"`
 
@@ -46,7 +46,7 @@ Output: t1_r1.rpkm_gene
 
 Output: scaling_factors
 
-# Scaling the overall gene expression levels, relative and absolute expression levels: 
+# Scaling the overall gene expression levels, relative and absolute transcript expression levels: 
 
 `indexFile="tr_indices"`
 
