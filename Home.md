@@ -16,7 +16,7 @@ Here you can find a brief manual for using our R and Matlab codes in order to re
 
 `estimateExpression *.prob -o * -t *.tr --outType RPKM -p parameters1.txt -P 2`
 
-The above process produces the *.rpkm file which contains 500 MCMC samples of the expression level estimates for each transcript included in the reference transcriptome file.
+Above process produces the *.rpkm file which contains 500 MCMC samples of the expression level estimates for each transcript included in the reference transcriptome file.
 
 
 
