@@ -46,7 +46,7 @@ Output: t1_r1.rpkm_gene
 
 Output: scaling_factors
 
-# Compute scaled overall gene expression levels, relative and absolute expression levels: 
+# Scale the overall gene expression levels, relative and absolute expression levels: 
 
 `indexFile="tr_indices"`
 
