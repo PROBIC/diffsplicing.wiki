@@ -18,7 +18,7 @@ Here you can find a brief manual for using our R and Matlab codes in order to re
 
 Above process produces the *.rpkm file which contains 500 MCMC samples of the expression level estimates for each transcript included in the reference transcriptome file.
 
-# Compute overall gene levels:
+# Computing overall gene levels:
 
 `indexFile="tr_indices"`
 
@@ -34,7 +34,7 @@ Above process produces the *.rpkm file which contains 500 MCMC samples of the ex
 
 Output: t1_r1.rpkm_gene
 
-# Compute scaling factors:
+# Computing scaling factors:
 
 `mcmc_filenames_in=list('t1_r1.rpkm_gene','t2_r1.rpkm_gene','t3_r1.rpkm_gene','t4_r1.rpkm_gene','t5_r1.rpkm_gene','t6_r1.rpkm_gene','t7_r1.rpkm_gene','t8_r1.rpkm_gene','t9_r1.rpkm_gene','t10_r1.rpkm_gene','t1_r2.rpkm_gene','t2_r2.rpkm_gene','t3_r2.rpkm_gene','t4_r2.rpkm_gene','t5_r2.rpkm_gene','t6_r2.rpkm_gene','t7_r2.rpkm_gene','t8_r2.rpkm_gene','t9_r2.rpkm_gene','t10_r2.rpkm_gene','t1_r3.rpkm_gene','t2_r3.rpkm_gene','t3_r3.rpkm_gene','t4_r3.rpkm_gene','t5_r3.rpkm_gene','t6_r3.rpkm_gene','t7_r3.rpkm_gene','t8_r3.rpkm_gene','t9_r3.rpkm_gene','t10_r3.rpkm_gene')`
 
@@ -46,7 +46,7 @@ Output: t1_r1.rpkm_gene
 
 Output: scaling_factors
 
-# Scale the overall gene expression levels, relative and absolute expression levels: 
+# Scaling the overall gene expression levels, relative and absolute expression levels: 
 
 `indexFile="tr_indices"`
 
@@ -64,7 +64,7 @@ Output: scaling_factors
 
 Outputs: t1_r1.rpkm_gene_scaled, t1_r1.rpkm_reltr_scaled, t1_r1.rpkm_abstr_scaled
 
-# Compute BitSeq means and variances:
+# Computing BitSeq means and variances:
 
 `mcmc_filenames_in=list("t1_r1.rpkm_gene_scaled") # apply the same also for *_reltr_scaled and *_abstr_scaled`
 
