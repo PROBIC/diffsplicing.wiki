@@ -1,0 +1,1 @@
+Codes for the Metropolis Hastings algorithm for estimating the variances from the replicated data available at the first time point and propagating them to the rest of the time series. 
