@@ -13,7 +13,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/gene_tec_GPsummary"`
+`resultFileName="gene_tec_GPsummary"`
 
 `varType="gene"`
 
@@ -35,7 +35,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/gene_modeled_GPsummary"`
+`resultFileName="gene_modeled_GPsummary"`
 
 `varType="gene"`
 
@@ -58,7 +58,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/gene_novar_GPsummary"`
+`resultFileName="gene_novar_GPsummary"`
 
 `varType="gene"`
 
@@ -82,7 +82,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/abstr_tec_GPsummary"`
+`resultFileName="abstr_tec_GPsummary"`
 
 `varType="abstr"`
 
@@ -104,7 +104,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/abstr_modeled_GPsummary"`
+`resultFileName="abstr_modeled_GPsummary"`
 
 `varType="abstr"`
 
@@ -126,7 +126,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/abstr_novar_GPsummary"`
+`resultFileName="abstr_novar_GPsummary"`
 
 `varType="abstr"`
 
@@ -151,7 +151,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/reltr_tec_GPsummary"`
+`resultFileName="reltr_tec_GPsummary"`
 
 `varType="reltr"`
 
@@ -174,7 +174,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/reltr_modeled_GPsummary"`
+`resultFileName="reltr_modeled_GPsummary"`
 
 `varType="reltr"`
 
@@ -198,7 +198,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/reltr_novar_GPsummary"`
+`resultFileName="reltr_novar_GPsummary"`
 
 `varType="reltr"`
 
@@ -222,7 +222,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/reltr_logisotr_GPsummary"`
+`resultFileName="reltr_logisotr_GPsummary"`
 
 `varType="reltr"`
 
@@ -244,7 +244,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 `varInd=list(2)`
 
-`resultFileName="res/reltr_isotr_GPsummary"`
+`resultFileName="reltr_isotr_GPsummary"`
 
 `varType="reltr"`
 
