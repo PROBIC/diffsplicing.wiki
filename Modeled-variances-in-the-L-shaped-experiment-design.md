@@ -4,7 +4,7 @@ Codes for the Metropolis Hastings algorithm for estimating the variances from th
 
 ## Overall gene level:
 
-`mcmc_filenames_in=list("t1_r1.rpkm_gene_scaled","t1_r2.rpkm_gene_scaled","t1_r3.rpkm_gene_scaled")`
+`mcmc_filenames_in=paste("t1_r",rep(1:3),".rpkm_gene_scaled",sep="")`
 
 `noLines=3811`
 
@@ -22,7 +22,7 @@ Output: t1_r1.rpkm_gene_scaled_params
 
 ## Absolute transcript level:
 
-`mcmc_filenames_in=list("t1_r1.rpkm_abstr_scaled","t1_r2.rpkm_abstr_scaled","t1_r3.rpkm_abstr_scaled")`
+`mcmc_filenames_in=paste("t1_r",rep(1:3),".rpkm_abstr_scaled",sep="")`
 
 `noLines=15530`
 
