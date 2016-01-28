@@ -3,7 +3,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 ## GPs with BitSeq variances :
 
-`dataFileNames=list('t1_r1.rpkm_gene_scaled_MeanTecVar','t1_r2.rpkm_gene_scaled_MeanTecVar','t1_r3.rpkm_gene_scaled_MeanTecVar','t2_r1.rpkm_gene_scaled_MeanTecVar','t2_r2.rpkm_gene_scaled_MeanTecVar','t2_r3.rpkm_gene_scaled_MeanTecVar','t3_r1.rpkm_gene_scaled_MeanTecVar','t3_r2.rpkm_gene_scaled_MeanTecVar','t3_r3.rpkm_gene_scaled_MeanTecVar','t4_r1.rpkm_gene_scaled_MeanTecVar','t4_r2.rpkm_gene_scaled_MeanTecVar','t4_r3.rpkm_gene_scaled_MeanTecVar','t5_r1.rpkm_gene_scaled_MeanTecVar','t5_r2.rpkm_gene_scaled_MeanTecVar','t5_r3.rpkm_gene_scaled_MeanTecVar','t6_r1.rpkm_gene_scaled_MeanTecVar','t6_r2.rpkm_gene_scaled_MeanTecVar','t6_r3.rpkm_gene_scaled_MeanTecVar','t7_r1.rpkm_gene_scaled_MeanTecVar','#t7_r2.rpkm_gene_scaled_MeanTecVar','t7_r3.rpkm_gene_scaled_MeanTecVar','t8_r1.rpkm_gene_scaled_MeanTecVar','t8_r2.rpkm_gene_scaled_MeanTecVar','t8_r3.rpkm_gene_scaled_MeanTecVa#r','t9_r1.rpkm_gene_scaled_MeanTecVar','t9_r2.rpkm_gene_scaled_MeanTecVar','t9_r3.rpkm_gene_scaled_MeanTecVar','t10_r1.rpkm_gene_scaled_MeanTecVar','t10_r2.rpkm_gene_scaled_MeanTecVar','t10_r3.rpkm_gene_scaled_MeanTecVar') # adjust if different number of replicates  used`
+`dataFileNames=paste("t",rep(1:10,3),"_r",rep(1:3,each=10),".rpkm_gene_scaled_MeanTecVar",sep="") # adjust if different number of replicates  used`
 
 `s1=1`
 
@@ -48,7 +48,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 ## GPs without fixed variances (naive):
 
-`dataFileNames=list('t1_r1.rpkm_gene_scaled_MeanTecVar','t1_r2.rpkm_gene_scaled_MeanTecVar','t1_r3.rpkm_gene_scaled_MeanTecVar','t2_r1.rpkm_gene_scaled_MeanTecVar','t2_r2.rpkm_gene_scaled_MeanTecVar','t2_r3.rpkm_gene_scaled_MeanTecVar','t3_r1.rpkm_gene_scaled_MeanTecVar','t3_r2.rpkm_gene_scaled_MeanTecVar','t3_r3.rpkm_gene_scaled_MeanTecVar','t4_r1.rpkm_gene_scaled_MeanTecVar','t4_r2.rpkm_gene_scaled_MeanTecVar','t4_r3.rpkm_gene_scaled_MeanTecVar','t5_r1.rpkm_gene_scaled_MeanTecVar','t5_r2.rpkm_gene_scaled_MeanTecVar','t5_r3.rpkm_gene_scaled_MeanTecVar','t6_r1.rpkm_gene_scaled_MeanTecVar','t6_r2.rpkm_gene_scaled_MeanTecVar','t6_r3.rpkm_gene_scaled_MeanTecVar','t7_r1.rpkm_gene_scaled_MeanTecVar','t7_r2.rpkm_gene_scaled_MeanTecVar','t7_r3.rpkm_gene_scaled_MeanTecVar','t8_r1.rpkm_gene_scaled_MeanTecVar','t8_r2.rpkm_gene_scaled_MeanTecVar','t8_r3.rpkm_gene_scaled_MeanTecVar','t9_r1.rpkm_gene_scaled_MeanTecVar','t9_r2.rpkm_gene_scaled_MeanTecVar','t9_r3.rpkm_gene_scaled_MeanTecVar','t10_r1.rpkm_gene_scaled_MeanTecVar','t10_r2.rpkm_gene_scaled_MeanTecVar','t10_r3.rpkm_gene_scaled_MeanTecVar') # adjust if different number of replicates  used`
+`dataFileNames=paste("t",rep(1:10,3),"_r",rep(1:3,each=10),".rpkm_gene_scaled_MeanTecVar",sep="") # adjust if different number of replicates  used`
 
 `s1=1`
 
@@ -72,7 +72,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 ## GPs with BitSeq variances :
 
-`dataFileNames=list('t1_r1.rpkm_abstr_scaled_MeanTecVar','t1_r2.rpkm_abstr_scaled_MeanTecVar','t1_r3.rpkm_abstr_scaled_MeanTecVar','t2_r1.rpkm_abstr_scaled_MeanTecVar','t2_r2.rp#km_abstr_scaled_MeanTecVar','t2_r3.rpkm_abstr_scaled_MeanTecVar','t3_r1.rpkm_abstr_scaled_MeanTecVar','t3_r2.rpkm_abstr_scaled_MeanTecVar','t3_r3.rpkm_abstr_scaled_MeanTecVar','t4_r1.rpkm_abstr_scaled_MeanTecVar','t4_r2.rpkm_abstr_scaled_MeanTecVar','t4_r3.rpkm_abstr_scaled_MeanTecVar','t5_r1.rpkm_abstr_scaled_MeanTecVar','t5_r2.rpkm_abstr_scaled_Mea#nTecVar','t5_r3.rpkm_abstr_scaled_MeanTecVar','t6_r1.rpkm_abstr_scaled_MeanTecVar','t6_r2.rpkm_abstr_scaled_MeanTecVar','t6_r3.rpkm_abstr_scaled_MeanTecVar','t7_r1.rpkm_abstr_scaled_MeanTecVar','t7_r2.rpkm_abstr_scaled_MeanTecVar','t7_r3.rpkm_abstr_scaled_MeanTecVar','t8_r1.rpkm_abstr_scaled_MeanTecVar','t8_r2.rpkm_abstr_scaled_MeanTecVar','t8_r3.rpk#m_abstr_scaled_MeanTecVar','t9_r1.rpkm_abstr_scaled_MeanTecVar','t9_r2.rpkm_abstr_scaled_MeanTecVar','t9_r3.rpkm_abstr_scaled_MeanTecVar','t10_r1.rpkm_abstr_scaled_MeanTecVar','t10_r2.rpkm_abstr_scaled_MeanTecVar','t10_r3.rpkm_abstr_scaled_MeanTecVar') # adjust if different number of replicates  used`
+`dataFileNames=paste("t",rep(1:10,3),"_r",rep(1:3,each=10),".rpkm_abstr_scaled_MeanTecVar",sep="")  # adjust if different number of replicates  used`
 
 `s1=1`
 
@@ -116,7 +116,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 ## GPs without fixed variances (naive):
 
-`dataFileNames=list('t1_r1.rpkm_abstr_scaled_MeanTecVar','t1_r2.rpkm_abstr_scaled_MeanTecVar','t1_r3.rpkm_abstr_scaled_MeanTecVar','t2_r1.rpkm_abstr_scaled_MeanTecVar','t2_r2.rpkm_abstr_scaled_MeanTecVar','t2_r3.rpkm_abstr_scaled_MeanTecVar','t3_r1.rpkm_abstr_scaled_MeanTecVar','t3_r2.rpkm_abstr_scaled_MeanTecVar','t3_r3.rpkm_abstr_scaled_MeanTecVar','t4_r1.rpkm_abstr_scaled_MeanTecVar','t4_r2.rpkm_abstr_scaled_MeanTecVar','t4_r3.rpkm_abstr_scaled_MeanTecVar','t5_r1.rpkm_abstr_scaled_MeanTecVar','t5_r2.rpkm_abstr_scaled_MeanTecVar','t5_r3.rpkm_abstr_scaled_MeanTecVar','t6_r1.rpkm_abstr_scaled_MeanTecVar','t6_r2.rpkm_abstr_scaled_MeanTecVar','t6_r3.rpkm_abstr_scaled_MeanTecVar','t7_r1.rpkm_abstr_scaled_MeanTecVar','t7_r2.rpkm_abstr_scaled_MeanTecVar','t7_r3.rpkm_abstr_scaled_MeanTecVar','t8_r1.rpkm_abstr_scaled_MeanTecVar','t8_r2.rpkm_abstr_scaled_MeanTecVar','t8_r3.rpkm_abstr_scaled_MeanTecVar','t9_r1.rpkm_abstr_scaled_MeanTecVar','t9_r2.rpkm_abstr_scaled_MeanTecVar','t9_r3.rpkm_abstr_scaled_MeanTecVar','t10_r1.rpkm_abstr_scaled_MeanTecVar','t10_r2.rpkm_abstr_scaled_MeanTecVar','t10_r3.rpkm_abstr_scaled_MeanTecVar') # adjust if different number of replicates  used`
+`dataFileNames=paste("t",rep(1:10,3),"_r",rep(1:3,each=10),".rpkm_abstr_scaled_MeanTecVar",sep="") # adjust if different number of replicates  used`
 
 `s1=1`
 
@@ -141,7 +141,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 ## GPs with BitSeq variances :
 
-`dataFileNames=list('t1_r1.rpkm_reltr_scaled_MeanTecVar','t1_r2.rpkm_reltr_scaled_MeanTecVar','t1_r3.rpkm_reltr_scaled_MeanTecVar','t2_r1.rpkm_reltr_scaled_MeanTecVar','t2_r2.rp#km_reltr_scaled_MeanTecVar','t2_r3.rpkm_reltr_scaled_MeanTecVar','t3_r1.rpkm_reltr_scaled_MeanTecVar','t3_r2.rpkm_reltr_scaled_MeanTecVar','t3_r3.rpkm_reltr_scaled_MeanTecVar','t4_r1.rpkm_reltr_scaled_MeanTecVar','t4_r2.rpkm_reltr_scaled_MeanTecVar','t4_r3.rpkm_reltr_scaled_MeanTecVar','t5_r1.rpkm_reltr_scaled_MeanTecVar','t5_r2.rpkm_reltr_scaled_Mea#nTecVar','t5_r3.rpkm_reltr_scaled_MeanTecVar','t6_r1.rpkm_reltr_scaled_MeanTecVar','t6_r2.rpkm_reltr_scaled_MeanTecVar','t6_r3.rpkm_reltr_scaled_MeanTecVar','t7_r1.rpkm_reltr_scaled_MeanTecVar','t7_r2.rpkm_reltr_scaled_MeanTecVar','t7_r3.rpkm_reltr_scaled_MeanTecVar','t8_r1.rpkm_reltr_scaled_MeanTecVar','t8_r2.rpkm_reltr_scaled_MeanTecVar','t8_r3.rpk#m_reltr_scaled_MeanTecVar','t9_r1.rpkm_reltr_scaled_MeanTecVar','t9_r2.rpkm_reltr_scaled_MeanTecVar','t9_r3.rpkm_reltr_scaled_MeanTecVar','t10_r1.rpkm_reltr_scaled_MeanTecVar','t10_r2.rpkm_reltr_scaled_MeanTecVar','t10_r3.rpkm_reltr_scaled_MeanTecVar')  # adjust if different number of replicates  used`
+`dataFileNames=paste("t",rep(1:10,3),"_r",rep(1:3,each=10),".rpkm_reltr_scaled_MeanTecVar",sep="")  # adjust if different number of replicates  used`
 
 `s1=1`
 
@@ -187,8 +187,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 ## GPs without fixed variances (naive):
 
-
-`dataFileNames=list('t1_r1.rpkm_reltr_scaled_MeanTecVar','t1_r2.rpkm_reltr_scaled_MeanTecVar','t1_r3.rpkm_reltr_scaled_MeanTecVar','t2_r1.rpkm_reltr_scaled_MeanTecVar','t2_r2.rpkm_reltr_scaled_MeanTecVar','t2_r3.rpkm_reltr_scaled_MeanTecVar','t3_r1.rpkm_reltr_scaled_MeanTecVar','t3_r2.rpkm_reltr_scaled_MeanTecVar','t3_r3.rpkm_reltr_scaled_MeanTecVar','t4_r1.rpkm_reltr_scaled_MeanTecVar','t4_r2.rpkm_reltr_scaled_MeanTecVar','t4_r3.rpkm_reltr_scaled_MeanTecVar','t5_r1.rpkm_reltr_scaled_MeanTecVar','t5_r2.rpkm_reltr_scaled_MeanTecVar','t5_r3.rpkm_reltr_scaled_MeanTecVar','t6_r1.rpkm_reltr_scaled_MeanTecVar','t6_r2.rpkm_reltr_scaled_MeanTecVar','t6_r3.rpkm_reltr_scaled_MeanTecVar','t7_r1.rpkm_reltr_scaled_MeanTecVar','t7_r2.rpkm_reltr_scaled_MeanTecVar','t7_r3.rpkm_reltr_scaled_MeanTecVar','t8_r1.rpkm_reltr_scaled_MeanTecVar','t8_r2.rpkm_reltr_scaled_MeanTecVar','t8_r3.rpkm_reltr_scaled_MeanTecVar','t9_r1.rpkm_reltr_scaled_MeanTecVar','t9_r2.rpkm_reltr_scaled_MeanTecVar','t9_r3.rpkm_reltr_scaled_MeanTecVar','t10_r1.rpkm_reltr_scaled_MeanTecVar','t10_r2.rpkm_reltr_scaled_MeanTecVar','t10_r3.rpkm_reltr_scaled_MeanTecVar') # adjust if different number of replicates  used`
+`dataFileNames=paste("t",rep(1:10,3),"_r",rep(1:3,each=10),".rpkm_reltr_scaled_MeanTecVar",sep="") # adjust if different number of replicates  used`
 
 `s1=1`
 
@@ -212,7 +211,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 ### ILRT transformation:
 
-`dataFileNames=list('t1_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr','t2_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr','t3_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr','t4_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr','t5_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr','t6_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr','t7_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr','t8_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr','t9_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr','t10_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr')`
+`dataFileNames=paste("t",rep(1:10),"_r1.rpkm_reltr_scaled_MeanTecVar_logiso_tr",sep="")`
 
 `s1=1`
 
@@ -234,7 +233,7 @@ In order to rank the genes and transcripts (in absolute and relative expression 
 
 ### IRT transformation:
 
-`dataFileNames=list('t1_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr','t2_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr','t3_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr','t4_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr','t5_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr','t6_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr','t7_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr','t8_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr','t9_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr','t10_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr')`
+`dataFileNames=paste("t",rep(1:10),"_r1.rpkm_reltr_scaled_MeanTecVar_iso_tr",sep="")`
 
 `s1=1`
 
