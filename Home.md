@@ -10,6 +10,10 @@ Here you can find a brief manual for using our R and Matlab codes in order to re
 
 `bowtie -q -v 3 --trim3 0 --trim5 0 --all -m 100 --threads 4 --sam ref_transcriptome *.fastq *.sam`
 
+Convert sam files into bam files with samtools (optional):
+
+`samtools view -hSb -o *.bam *.sam`
+
 # Expression level estimation by BitSeq:
 
 `parseAlignment *.bam --format=BAM -o *.prob --trSeqFile ref_transcriptome.fa --trInfoFile *.tr --verbose`
